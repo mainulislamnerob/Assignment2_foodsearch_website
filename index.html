@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal Finder</title>
+  <style>
+    body {
+      max-width: 1000px;
+      margin: auto;
+      font-family: Arial, sans-serif;
+      background-color: #f3e6ff;
+      color: #333;
+    }
+
+    #meal-details {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin: 30px auto;
+    }
+
+    #input-field {
+      width: 60%;
+      margin: 30px auto;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    input {
+      width: 70%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      background-color: #ffffff;
+    }
+
+    button {
+      width: 25%;
+      padding: 12px;
+      background-color: #5cb85c;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #4cae4c;
+    }
+
+    #meal-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 40px;
+    }
+
+    .meal-card {
+      background-color: #fff3e6;
+      /* pastel orange background */
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .meal-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .meal-card img {
+      border-radius: 10px;
+    }
+
+    .meal-card h1 {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    .meal-card p {
+      margin: 5px 0;
+      color: #666;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div id="meal-details"></div>
+
+  <div id="input-field">
+    <input type="search" placeholder="Search by food name..." id="searchText" />
+    <button onclick="handleSearch()">Search</button>
+  </div>
+
+  <div id="meal-container"></div>
+
+  <script src="mealsearch.js"></script>
+</body>
+
+</html>
